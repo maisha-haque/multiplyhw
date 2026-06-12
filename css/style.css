@@ -1,0 +1,56 @@
+body{
+    background: linear-gradient(90deg,rgba(0, 0, 0, 1) 0%, rgba(59, 59, 59, 1) 35%, rgba(48, 48, 48, 1) 100%);
+}
+h1{
+    text-align: center;
+    color: yellow;
+    text-transform: uppercase;
+}
+.marginn{
+    margin-top: 100px;
+}
+.box{
+    margin: 0 auto;
+    height: 400px;
+    width: 600px;
+    padding: 15px 15px;
+    background-color: rgb(253, 253, 60);
+    border-radius: 20px;
+    border: solid 2px yellow;
+    box-shadow: 8px 8px 8px rgba(0, 0, 0, 0.112);
+}
+.boxx{
+    margin: 5px 8px;
+    height: 380px;
+    width: 580px;
+    background-color: rgb(246, 246, 198);
+    border-radius: 20px;
+    border: solid 2px yellow;
+    box-shadow: 8px 8px 8px rgba(0, 0, 0, 0.112);
+}
+
+#number{
+    height: 30px;
+    width: 50%;
+    margin-top: 20px;
+    margin-left: 115px;
+}
+#numbtn{
+     padding: 7px 40px;
+     background: white;
+     color: darkgoldenrod;
+     border-radius: 10px;
+     border: none;
+}
+#numbtn:hover{
+     background:  rgba(253, 253, 60, 0.837);
+     color: white;
+     font-weight: 600;
+    
+}
+#result{
+    margin: 20px 120px;
+    font-size: 18px;
+    color: darkgoldenrod;
+    font-weight: 400;
+}
